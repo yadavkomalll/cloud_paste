@@ -38,6 +38,6 @@ services:
 networks:
   cloud-paste-net:
     driver: bridge
-EOF
+EOF:
 sudo chown jenkins:jenkins /opt/cloud-paste/docker-compose.yml
 sudo docker compose up -d --build && sudo docker ps
