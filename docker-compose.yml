@@ -1,5 +1,4 @@
-sudo python3 -c '
-yaml_text = """services:
+services:
   backend:
     build:
       context: ./backend
@@ -39,6 +38,3 @@ yaml_text = """services:
 networks:
   cloud-paste-net:
     driver: bridge
-"""
-open("/opt/cloud-paste/docker-compose.yml", "w").write(yaml_text)
-' && sudo chown jenkins:jenkins /opt/cloud-paste/docker-compose.yml
