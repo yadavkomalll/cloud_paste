@@ -1,4 +1,3 @@
-cat << 'EOF' | sudo tee /opt/cloud-paste/docker-compose.yml
 services:
   backend:
     build:
